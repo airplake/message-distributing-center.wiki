@@ -3,4 +3,4 @@
 # 说明  
 + rabbitmq公用类  
 
-    集成在mdc的项目中，只需要提供publish和consume方法。具体用哪个服务商，在consume方法中通过config配置，require不同的module包，实现其功能
+    > 集成在mdc的项目中，只需要提供publish和consume方法。具体用哪个服务商，在consume方法中通过config配置，require不同的module包，实现其功能
