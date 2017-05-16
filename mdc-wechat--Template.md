@@ -6,12 +6,12 @@ post /api/wechat
 
 ```javascrpt
 {
-    "queue":"wechat",  // 唯一
+    "queue":"wechat-wechat",  // 唯一
     "templateId": "",  //模板id
     "to": "openid",   // openid
     "url": "https://www.baidu.com",  // 链接url
     "data": {
-        "city": {
+        "ktv": {
             "value": "Shanghai", // 模板参数
             "color": "#000"
         }
