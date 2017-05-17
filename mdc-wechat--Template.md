@@ -20,7 +20,7 @@ post /api/wechat
 ```
 
 
-dev url = http://dev-yedian.chinacloudapp.cn:3001
+dev url = http://dev-api.chinacloudapp.cn:3001
 
 ### tempalte
 
