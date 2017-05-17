@@ -36,19 +36,18 @@ templateId:t1wCDHOxamWxbpk0BbshCJ1m-9gx1GyymEE-j6Aivyc
 ```
 * 商家确认有房
 ```
-预定已受理通知 您的KTV预定订单商家已确认 商户：{{merchant.DATA}} 时间：{{time.DATA}} 人数：{{num.DATA}}人 类型：{{type.DATA}} 到场后点击此消息，凭二维码验证即刻获取预定包房及套餐
+预定已受理通知 您的KTV预定订单商家已确认 商户：{{merchant.DATA}} 时间：{{time.DATA}} 类型：{{type.DATA}} {{num.DATA}}人 到场后点击此消息，凭二维码验证即刻获取预定包房及套餐
 ```
 ```
 预定已受理通知
 您的KTV预定订单商家已确认
 商户：UFO-KTV
 时间：2017-04-26 17：00：00
-人数：5-12人
-类型：中包
+类型：中包5-12人
 到场后点击此消息，凭二维码验证即刻获取预定包房及套餐
 ```
 ```
-templateId:RPJDHgCopY3lQ6b6PuZpKHdE3tanW6IkNOMKttmDNwQ
+templateId:act3JIpXP5FtwGEd3nflPD69ZN7mGTv9sqM5soAm3Wk
 ```
 * 无房
 ```
