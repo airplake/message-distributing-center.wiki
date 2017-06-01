@@ -51,6 +51,17 @@ templateId:ktHaA9NdIj-IV-ec7jsCR-R_GaF4LhdlMk9QEBYpAZQ
 ```
 ```
 templateId:lc9SBuYpQ7VLdvwNGGaRIwVE-ychiTG5RgfzjrJblsg
+
+templateId (NightPlus): W0SD6fOrDlSc763b19cndjvA82naKNvGy9NAGLZrjSo
+
+标题：预定成功通知
+
+{{first.DATA}}
+客户姓名：{{keyword1.DATA}}
+客户手机：{{keyword2.DATA}}
+提交时间：{{keyword3.DATA}}
+预定详情：{{keyword4.DATA}}
+{{remark.DATA}}
 ```
 * 无房
 ```
