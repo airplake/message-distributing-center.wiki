@@ -1,7 +1,7 @@
 ### 一、wechat message
 
 ```
-1.1 发送客服消息
+1.1 customer message
 ```
 
 ```
@@ -24,7 +24,7 @@ body
 ```
 
 ```
-1.2 发送模板消息
+1.2 template message
 ```
 
 ```
@@ -47,6 +47,58 @@ body
             }
         }
     }
+}
+```
+
+### 二、sms message
+
+```
+2.1 login sms
+```
+
+```
+post /api/sms?type=login
+```
+
+body
+
+```
+{
+  "phone": "string"
+}
+```
+
+```
+2.2 template sms
+```
+
+```
+post /api/smsByTemplate
+```
+
+body
+
+```
+{
+  "templateid": templateid,
+  "tel": "tel",
+  "message": "value"
+}
+```
+
+```
+2.3 other sms
+```
+
+```
+post /api/sms
+```
+
+body
+
+```
+{
+  "phone": "string"
 }
 ```
 
