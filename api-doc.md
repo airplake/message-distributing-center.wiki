@@ -116,7 +116,7 @@ body
 
 ```
   {
-      audience: 'all', // 要发送目标:all || ios || android || "[$jpush_regId1, $jpush_regId2,...]"//必填
+      audience: 'all', // 要发送目标:all || ios || android || [id,..]//必填
       title: '新人有礼了', // 通知标题 , 可选
       content: '10月31日晚，凡是首充用户，享受1000元现金券！', // 通知的具体内容 //必填
       android: { // 可选
@@ -141,4 +141,3 @@ body
       extra: {} // 额外的信息，json格式 可选
     }
 ```
-
