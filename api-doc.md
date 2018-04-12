@@ -131,7 +131,8 @@ body
         'mutable-content': true, // 推送的时候携带”mutable-content":true 说明是支持iOS10的UNNotificationServiceExtension，如果不携带此字段则是普通的Remote Notification。详情参考：UNNotificationServiceExtension
         category: 'xx' // IOS8才支持。设置APNs payload中的"category"字段值
       },
-      options: { // 可选 ,发送通知选项
+      options: { // ,发送通知选项
+	"apns_production": true, // prod 必加
         time_to_live: 86400, // 单位：秒 离线消息在极光保留时长
         override_msg_id: ['xxmsg_id1', 'xxmsg_id2'], // 如果当前的推送要覆盖之前的一条推送，这里填写前一条推送的 msg_id 就会产生覆盖效果 ,暂时先不支持
         apns_collapse_id: 'xxx', // 可选  APNs 新通知如果匹配到当前通知中心有相同 apns-collapse-id 字段的通知，则会用新通知内容来更新它，并使其置于通知中心首位。collapse id 长度不可超过 64 bytes。
