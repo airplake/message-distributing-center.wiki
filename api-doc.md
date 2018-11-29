@@ -82,7 +82,9 @@ body
 {
   "templateid": templateid,
   "tel": "tel",
-  "message": "value"
+  "message": {
+      "name"：""
+   }
 }
 ```
 
